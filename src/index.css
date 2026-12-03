@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --color-clay: 202 123 66;
+  --color-clay-dark: 168 94 48;
+  --color-cream: 247 235 211;
+  --color-cream-deep: 239 223 192;
+  --color-cocoa: 82 25 8;
+  --color-ink: 61 40 29;
+  --color-moss: 114 128 90;
+  font-family: "Plus Jakarta Sans", Arial, sans-serif;
+  color: rgb(var(--color-cocoa));
+  background: rgb(var(--color-cream));
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  scroll-behavior: smooth;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-clay: 48 34 27;
+  --color-clay-dark: 211 135 83;
+  --color-cream: 30 24 20;
+  --color-cream-deep: 57 43 33;
+  --color-cocoa: 247 231 207;
+  --color-ink: 235 221 201;
+  --color-moss: 169 184 135;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: rgb(var(--color-cream));
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  color: #f7ebd3;
+  background: #a85e30;
+}
+
+@layer components {
+  .page-wrap {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8 lg:px-10;
+  }
+
+  .eyebrow {
+    @apply text-[10px] font-bold uppercase tracking-[0.17em] text-clay-dark;
+  }
+
+  .section-title {
+    @apply font-display text-[30px] font-bold leading-[1.12] tracking-[-0.025em] text-cocoa sm:text-[38px];
+  }
+
+  .page-shell {
+    @apply min-h-screen bg-clay py-14 sm:py-20;
+  }
+}
